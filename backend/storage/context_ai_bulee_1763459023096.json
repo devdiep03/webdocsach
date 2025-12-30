@@ -1,0 +1,1 @@
+{"memory":{"conversations":[{"id":"691c3fcf1d0b0","message":"nói về nội dung gì","response":"Bạn muốn hỏi về nội dung sách nào? Vui lòng nêu rõ tên sách.","timestamp":1763459023,"entities_mentioned":[],"intent":"book_info"}]},"entities":[],"flow":[{"id":"691c3fcf1d0b0","intent":"book_info","entities":[],"timestamp":1763459023}],"last_updated":1763459023}

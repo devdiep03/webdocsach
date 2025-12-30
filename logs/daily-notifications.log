@@ -1,0 +1,28 @@
+﻿[2025-10-06 17:36:40] Daily notifications executed successfully:
+{"success":true,"message":"Daily smart notifications ─æ├ú ─æ╞░ß╗úc tß║ío","timestamp":"2025-10-06 12:36:42","users_processed":4,"results":{"1":{"streak":0,"books_completed":4,"highlights":2,"notifications_created":[]},"2":{"streak":0,"books_completed":2,"highlights":0,"notifications_created":[]},"3":{"streak":0,"books_completed":1,"highlights":0,"notifications_created":[]},"4":{"streak":0,"books_completed":2,"highlights":0,"notifications_created":[]}}}
+==================================================
+
+[2025-10-08 13:38:41] Daily notifications executed successfully:
+─Éang xß╗¡ l├╜ 5 users...
+==================================================
+
+[2025-10-08 13:39:15] Daily notifications executed successfully:
+─Éang xß╗¡ l├╜ 5 users... {"success":true,"message":"Universal daily reading reminders ─æ├ú ─æ╞░ß╗úc tß║ío cho Tß║ñT Cß║ó users","timestamp":"2025-10-08 08:39:17","total_users_processed":5,"total_notifications_created":0,"results":{"1":{"user_name":"Admin - WebdocSach","notifications_created":["Already has reminder today - skipped"],"skipped":true},"2":{"user_name":"Nguyß╗àn V─ân A","notifications_created":["Already has reminder today - skipped"],"skipped":true},"3":{"user_name":"Trß║ºn Thß╗ï B","notifications_created":["Already has reminder today - skipped"],"skipped":true},"4":{"user_name":"Hß╗ông Diß╗çp","notifications_created":["Already has reminder today - skipped"],"skipped":true},"5":{"user_name":"Test User Updated","notifications_created":["Already has reminder today - skipped"],"skipped":true}}}
+==================================================
+
+[2025-10-09 15:30:16] Daily notifications executed successfully:
+─Éang xß╗¡ l├╜ 5 users...
+==================================================
+
+[2025-10-10 00:47:26] Daily notifications executed successfully:
+─Éang xß╗¡ l├╜ 5 users... {"success":true,"message":"Universal daily reading reminders ─æ├ú ─æ╞░ß╗úc tß║ío cho Tß║ñT Cß║ó users","timestamp":"2025-10-09 19:47:28","total_users_processed":5,"total_notifications_created":1,"results":{"1":{"user_name":"Admin - WebdocSach","notifications_created":["Already has reminder today - skipped"],"skipped":true},"2":{"user_name":"Nguyß╗àn V─ân A","notifications_created":["Already has reminder today - skipped"],"skipped":true},"3":{"user_name":"Trß║ºn Thß╗ï B","notifications_created":["Already has reminder today - skipped"],"skipped":true},"4":{"user_name":"Hß╗ông Diß╗çp","notifications_created":["Already has reminder today - skipped"],"skipped":true},"5":{"user_name":"Test User Updated","current_book":"Kh├┤ng c├│","streak":0,"books_completed":0,"read_today":false,"notifications_created":["Reminder (Streak: 0)"],"message_preview":"Ch├áo Test User Updated! ΓÿÇ∩╕Å H├úy d├ánh 15-30 ph├║t ─æß╗â ─æß╗ìc s├ích v├á kh├ím ph├í ─æiß╗üu g├¼..."}}}
+==================================================
+
+[2025-10-10 09:00:01] Daily notifications executed successfully:
+{"success":false,"error":"SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it","timestamp":"2025-10-10 04:00:06"}
+==================================================
+
+2025-10-12 14:36:56 - ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+2025-10-12 14:37:32 - ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause'
+2025-10-12 14:37:54 - Daily notifications created: 10 for 3 users
+2025-10-12 14:56:29 - Daily notifications created: 10 for 3 users

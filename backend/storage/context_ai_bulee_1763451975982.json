@@ -1,0 +1,1 @@
+{"memory":{"conversations":[{"id":"691c244802cce","message":"Phân tích nội dung và đánh giá sách","response":"Bạn muốn hỏi về nội dung sách nào? Vui lòng nêu rõ tên sách.","timestamp":1763451976,"entities_mentioned":[],"intent":"review"}]},"entities":[],"flow":[{"id":"691c244802cce","intent":"review","entities":[],"timestamp":1763451976}],"last_updated":1763451976}

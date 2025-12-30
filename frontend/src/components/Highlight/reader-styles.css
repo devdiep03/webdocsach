@@ -1,0 +1,265 @@
+/* Custom slider styles for font size */
+.slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.slider::-webkit-slider-track {
+  background: #e2e8f0;
+  height: 8px;
+  border-radius: 4px;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #3b82f6;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.slider::-webkit-slider-thumb:hover {
+  background: #2563eb;
+  transform: scale(1.1);
+}
+
+/* Text Selection Highlighting - BRIGHT and VISIBLE */
+.simple-highlight-container ::selection {
+  background-color: #fef08a !important; /* Bright yellow background */
+  color: #854d0e !important; /* Dark yellow text for contrast */
+  text-shadow: none !important;
+}
+
+.simple-highlight-container ::-moz-selection {
+  background-color: #fef08a !important;
+  color: #854d0e !important;
+  text-shadow: none !important;
+}
+
+.simple-highlight-container ::-webkit-selection {
+  background-color: #fef08a !important;
+  color: #854d0e !important;
+  text-shadow: none !important;
+}
+
+/* Chapter content block - ALLOW CONTINUOUS SELECTION */
+.chapter-content-block {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+}
+
+.chapter-content-block ::selection {
+  background-color: #fef08a !important;
+  color: #854d0e !important;
+  text-shadow: none !important;
+}
+
+.chapter-content-block ::-moz-selection {
+  background-color: #fef08a !important;
+  color: #854d0e !important;
+  text-shadow: none !important;
+}
+
+.chapter-content-block ::-webkit-selection {
+  background-color: #fef08a !important;
+  color: #854d0e !important;
+  text-shadow: none !important;
+}
+
+/* Chapter paragraph selection - LEGACY SUPPORT */
+.chapter-paragraph ::selection {
+  background-color: #fef08a !important;
+  color: #854d0e !important;
+  text-shadow: none !important;
+}
+
+.chapter-paragraph ::-moz-selection {
+  background-color: #fef08a !important;
+  color: #854d0e !important;
+  text-shadow: none !important;
+}
+
+.chapter-paragraph ::-webkit-selection {
+  background-color: #fef08a !important;
+  color: #854d0e !important;
+  text-shadow: none !important;
+}
+
+.slider::-moz-range-track {
+  background: #e2e8f0;
+  height: 8px;
+  border-radius: 4px;
+  border: none;
+}
+
+.slider::-moz-range-thumb {
+  background: #3b82f6;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.slider::-moz-range-thumb:hover {
+  background: #2563eb;
+  transform: scale(1.1);
+}
+
+/* Search highlight animation */
+@keyframes searchPulse {
+  0%, 100% {
+    background-color: #fde047;
+    border-color: #f59e0b;
+  }
+  50% {
+    background-color: #facc15;
+    border-color: #d97706;
+  }
+}
+
+.search-highlight {
+  animation: searchPulse 2s infinite !important;
+  background-color: #fde047 !important;
+  color: #000000 !important;
+  font-weight: bold !important;
+  padding: 3px 6px !important;
+  border-radius: 4px !important;
+  border: 2px solid #f59e0b !important;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.3) !important;
+  display: inline !important;
+  line-height: inherit !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  position: relative !important;
+  z-index: 10 !important;
+}
+
+/* Force font styles in reading content */
+.reading-content {
+  font-family: inherit !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+}
+
+.reading-content * {
+  font-family: inherit !important;
+  font-size: inherit !important;
+}
+
+/* Ensure highlight spans inherit font */
+.highlight-span {
+  font-family: inherit !important;
+  font-size: inherit !important;
+}
+
+/* Clean highlight container */
+.clean-highlight-container {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+}
+
+.paragraph-container {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+  isolation: isolate; /* Prevent selection bleeding */
+}
+
+.paragraph-container:hover {
+  background-color: rgba(59, 130, 246, 0.05);
+  transition: background-color 0.2s ease;
+}
+
+
+
+/* Force text selection to work EVERYWHERE */
+.select-text, .select-text *, .chapter-content, .chapter-content *, 
+.reading-content, .reading-content *, 
+.chapter-paragraph, .chapter-paragraph *,
+.highlight-container, .highlight-container *,
+.clean-highlight-container, .clean-highlight-container *,
+.paragraph-container, .paragraph-container *,
+p, p *, div, div *, span, span *,
+h1, h1 *, h2, h2 *, h3, h3 *, h4, h4 *, h5, h5 *, h6, h6 * {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+  -khtml-user-select: text !important;
+}
+
+/* Override any conflicting styles */
+.reading-content, .highlight-container {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+  cursor: text !important;
+}
+
+
+
+/* Make sure all content inside can be selected */
+* {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+}
+
+/* Force specific elements that might block selection */
+button, input, textarea, select {
+  user-select: auto !important;
+  -webkit-user-select: auto !important;
+  -moz-user-select: auto !important;
+  -ms-user-select: auto !important;
+}
+
+/* Highlight container specific styles */
+.highlight-container {
+  position: relative;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* Highlight spans */
+.highlight-span {
+  display: inline !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+  white-space: inherit !important;
+  word-spacing: inherit !important;
+  letter-spacing: inherit !important;
+}
+
+/* Prevent highlight spans from breaking text selection */
+.highlight-span:before,
+.highlight-span:after {
+  content: none !important;
+}
+
+/* Ensure paragraphs have proper spacing */
+.chapter-paragraph {
+  margin-bottom: 1em;
+  line-height: 1.8;
+}
+
+/* Clean paragraph separation */
+.chapter-paragraph + .chapter-paragraph {
+  margin-top: 1em;
+}

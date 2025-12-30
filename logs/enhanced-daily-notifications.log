@@ -1,0 +1,24 @@
+﻿[2025-10-10 00:53:43] BOTH SCRIPTS executed:
+NEW DAY GREETINGS:
+DEBUG: User 1 already has greeting today DEBUG: User 2 already has greeting today DEBUG: User 3 already has greeting today DEBUG: User 4 already has greeting today DEBUG: User 5 already has greeting today {"success":true,"message":"New day greetings ─æ├ú ─æ╞░ß╗úc tß║ío","timestamp":"2025-10-09 19:53:45","day_of_week":"Unknown","date":"09\/10\/2025","users_processed":5,"notifications_created":0,"results":[]}
+
+DAILY REMINDERS:
+{"success":true,"message":"Daily smart notifications ─æ├ú ─æ╞░ß╗úc tß║ío","timestamp":"2025-10-09 19:53:47","users_processed":4,"results":{"1":{"streak":0,"books_completed":4,"highlights":2,"notifications_created":[]},"2":{"streak":0,"books_completed":2,"highlights":0,"notifications_created":[]},"3":{"streak":0,"books_completed":1,"highlights":0,"notifications_created":[]},"4":{"streak":3,"books_completed":0,"highlights":0,"notifications_created":[]}}}
+============================================================
+
+[2025-10-10 08:53:38] NEW DAY GREETINGS executed:
+{"success":false,"error":"SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it","timestamp":"2025-10-10 03:53:43"}
+============================================================
+
+[2025-10-10 20:00:01] DAILY REMINDERS executed:
+{"success":true,"message":"Daily smart notifications ─æ├ú ─æ╞░ß╗úc tß║ío","timestamp":"2025-10-10 15:00:03","users_processed":4,"results":{"1":{"streak":0,"books_completed":4,"highlights":2,"notifications_created":[]},"2":{"streak":0,"books_completed":2,"highlights":0,"notifications_created":[]},"3":{"streak":0,"books_completed":1,"highlights":0,"notifications_created":[]},"4":{"streak":0,"books_completed":0,"highlights":0,"notifications_created":[]}}}
+============================================================
+
+[2025-10-11 08:34:05] NEW DAY GREETINGS executed:
+{"success":false,"error":"SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it","timestamp":"2025-10-11 03:34:10"}
+============================================================
+
+[2025-10-11 20:00:02] DAILY REMINDERS executed:
+{"success":true,"message":"Daily smart notifications ─æ├ú ─æ╞░ß╗úc tß║ío","timestamp":"2025-10-11 15:00:04","users_processed":4,"results":{"1":{"streak":0,"books_completed":4,"highlights":2,"notifications_created":["Daily: Reminder (Streak: 0)"]},"2":{"streak":0,"books_completed":2,"highlights":0,"notifications_created":["Daily: Reminder (Streak: 0)"]},"3":{"streak":0,"books_completed":1,"highlights":0,"notifications_created":["Daily: Reminder (Streak: 0)"]},"4":{"streak":0,"books_completed":0,"highlights":0,"notifications_created":["Daily: Reminder (Streak: 0)"]}}}
+============================================================
+

@@ -1,0 +1,11 @@
+﻿# SQL Backups (optional - can ignore if too large)
+backups/
+
+# Database dumps (optional - exclude from git if contains sensitive data)
+*.sql.gz
+*.sql.zip
+
+# Temporary SQL files
+temp_*.sql
+backup_*.sql
+*_backup.sql

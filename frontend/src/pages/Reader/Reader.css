@@ -1,0 +1,1388 @@
+/* Chapter Content Formatting - WITH DEBUG */
+.chapter-paragraph {
+  margin-bottom: 1.25rem !important;
+  line-height: 1.8 !important;
+  text-align: justify !important;
+  color: inherit !important;
+  font-size: inherit !important;
+  font-family: inherit !important;
+  display: block !important;
+  border-left: 3px solid #10b981 !important; /* DEBUG: Green border */
+  padding-left: 1rem !important;
+  background: rgba(16, 185, 129, 0.1) !important; /* DEBUG: Light green background */
+}
+
+.chapter-numbered-list {
+  margin: 1.5rem 0 !important;
+  padding-left: 0 !important;
+  counter-reset: chapter-counter !important;
+  list-style: none !important;
+  border: 2px solid #3b82f6 !important; /* DEBUG: Blue border */
+  border-radius: 8px !important;
+  padding: 1rem !important;
+  background: rgba(59, 130, 246, 0.1) !important; /* DEBUG: Light blue background */
+}
+
+.chapter-list-item {
+  list-style: none !important;
+  margin-bottom: 0.75rem !important;
+  padding-left: 2rem !important;
+  position: relative !important;
+  line-height: 1.7 !important;
+  color: inherit !important;
+  font-size: inherit !important;
+  font-family: inherit !important;
+  display: list-item !important;
+  border-left: 2px solid #f59e0b !important; /* DEBUG: Orange border */
+  padding-left: 2.5rem !important;
+  background: rgba(245, 158, 11, 0.1) !important; /* DEBUG: Light orange background */
+}
+
+.chapter-list-item::before {
+  content: counter(chapter-counter) "." !important;
+  counter-increment: chapter-counter !important;
+  position: absolute !important;
+  left: 0.5rem !important;
+  top: 0 !important;
+  font-weight: bold !important;
+  color: #dc2626 !important; /* DEBUG: Red numbers */
+  font-size: 1.2em !important;
+  background: white !important;
+  padding: 0 0.25rem !important;
+  border-radius: 50% !important;
+}
+
+/* Force override any conflicting styles with higher specificity */
+* .reader-content * .chapter-content * p,
+* .reader-content * .chapter-content * .chapter-paragraph {
+  margin-bottom: 1.25rem !important;
+  line-height: 1.8 !important;
+  text-align: justify !important;
+  border-left: 3px solid #10b981 !important;
+  padding-left: 1rem !important;
+  background: rgba(16, 185, 129, 0.1) !important;
+}
+
+* .reader-content * .chapter-content * ol,
+* .reader-content * .chapter-content * .chapter-numbered-list {
+  margin: 1.5rem 0 !important;
+  padding-left: 0 !important;
+  counter-reset: chapter-counter !important;
+  border: 2px solid #3b82f6 !important;
+  border-radius: 8px !important;
+  padding: 1rem !important;
+  background: rgba(59, 130, 246, 0.1) !important;
+}
+
+* .reader-content * .chapter-content * li,
+* .reader-content * .chapter-content * .chapter-list-item {
+  margin-bottom: 0.75rem !important;
+  padding-left: 2.5rem !important;
+  position: relative !important;
+  border-left: 2px solid #f59e0b !important;
+  background: rgba(245, 158, 11, 0.1) !important;
+}
+
+* .reader-content * .chapter-content * .chapter-list-item::before {
+  content: counter(chapter-counter) "." !important;
+  counter-increment: chapter-counter !important;
+  position: absolute !important;
+  left: 0.5rem !important;
+  top: 0 !important;
+  font-weight: bold !important;
+  color: #dc2626 !important;
+  font-size: 1.2em !important;
+  background: white !important;
+  padding: 0 0.25rem !important;
+  border-radius: 50% !important;
+}
+
+/* Reader Page Ultra Beautiful Styling and Animations */
+
+/* Ultra Premium Keyframe Animations */
+@keyframes fadeIn {
+  0% { 
+    opacity: 0; 
+    transform: translateY(30px) scale(0.95) rotateX(10deg);
+    filter: blur(10px);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateY(15px) scale(0.98) rotateX(5deg);
+    filter: blur(3px);
+  }
+  100% { 
+    opacity: 1; 
+    transform: translateY(0) scale(1) rotateX(0deg);
+    filter: blur(0px);
+  }
+}
+
+@keyframes fadeInUp {
+  0% { 
+    opacity: 0; 
+    transform: translateY(60px) scale(0.92) rotateX(20deg);
+    filter: blur(12px);
+  }
+  30% {
+    opacity: 0.4;
+    transform: translateY(35px) scale(0.96) rotateX(12deg);
+    filter: blur(6px);
+  }
+  70% {
+    opacity: 0.9;
+    transform: translateY(8px) scale(1.01) rotateX(-1deg);
+    filter: blur(1px);
+  }
+  100% { 
+    opacity: 1; 
+    transform: translateY(0) scale(1) rotateX(0deg);
+    filter: blur(0px);
+  }
+}
+
+@keyframes scaleIn {
+  0% { 
+    opacity: 0; 
+    transform: scale(0.8) rotateY(15deg) rotateX(15deg);
+    filter: blur(8px);
+  }
+  30% {
+    opacity: 0.5;
+    transform: scale(0.9) rotateY(8deg) rotateX(8deg);
+    filter: blur(4px);
+  }
+  70% {
+    opacity: 0.9;
+    transform: scale(1.02) rotateY(-2deg) rotateX(-2deg);
+    filter: blur(1px);
+  }
+  100% { 
+    opacity: 1; 
+    transform: scale(1) rotateY(0deg) rotateX(0deg);
+    filter: blur(0px);
+  }
+}
+
+@keyframes slideInFromLeft {
+  0% { 
+    opacity: 0; 
+    transform: translateX(-150px) rotateY(-25deg) scale(0.9);
+    filter: blur(8px);
+  }
+  50% {
+    opacity: 0.8;
+    transform: translateX(-30px) rotateY(-8deg) scale(0.95);
+    filter: blur(3px);
+  }
+  100% { 
+    opacity: 1; 
+    transform: translateX(0) rotateY(0deg) scale(1);
+    filter: blur(0px);
+  }
+}
+
+@keyframes slideInFromRight {
+  0% { 
+    opacity: 0; 
+    transform: translateX(150px) rotateY(25deg) scale(0.9);
+    filter: blur(8px);
+  }
+  50% {
+    opacity: 0.8;
+    transform: translateX(30px) rotateY(8deg) scale(0.95);
+    filter: blur(3px);
+  }
+  100% { 
+    opacity: 1; 
+    transform: translateX(0) rotateY(0deg) scale(1);
+    filter: blur(0px);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotateX(0deg) scale(1);
+    filter: brightness(1);
+  }
+  25% {
+    transform: translateY(-12px) rotateX(3deg) scale(1.01);
+    filter: brightness(1.1);
+  }
+  50% {
+    transform: translateY(-8px) rotateX(0deg) scale(1.02);
+    filter: brightness(1.05);
+  }
+  75% {
+    transform: translateY(-15px) rotateX(-3deg) scale(1.01);
+    filter: brightness(1.1);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+    filter: brightness(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.08) rotate(2deg);
+    filter: brightness(1.2);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -400% 0;
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    background-position: 0% 0;
+    transform: scale(1.02) rotate(1deg);
+  }
+  100% {
+    background-position: 400% 0;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes progressGlow {
+  0%, 100% {
+    box-shadow: 
+      0 0 15px rgba(59, 130, 246, 0.6),
+      0 0 30px rgba(147, 51, 234, 0.4),
+      0 0 45px rgba(59, 130, 246, 0.2),
+      inset 0 0 20px rgba(255, 255, 255, 0.1);
+    filter: brightness(1);
+  }
+  50% {
+    box-shadow: 
+      0 0 30px rgba(59, 130, 246, 0.9),
+      0 0 60px rgba(147, 51, 234, 0.7),
+      0 0 90px rgba(59, 130, 246, 0.5),
+      inset 0 0 40px rgba(255, 255, 255, 0.2);
+    filter: brightness(1.3);
+  }
+}
+
+@keyframes magicSparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0) rotate(0deg) translateY(0);
+    filter: brightness(1);
+  }
+  25% {
+    opacity: 0.7;
+    transform: scale(0.5) rotate(90deg) translateY(-10px);
+    filter: brightness(1.5);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1) rotate(180deg) translateY(-5px);
+    filter: brightness(2);
+  }
+  75% {
+    opacity: 0.7;
+    transform: scale(0.8) rotate(270deg) translateY(-8px);
+    filter: brightness(1.8);
+  }
+}
+
+@keyframes morphBackground {
+  0%, 100% {
+    background-position: 0% 50%;
+    filter: hue-rotate(0deg) brightness(1) saturate(1);
+    transform: scale(1);
+  }
+  25% {
+    background-position: 100% 25%;
+    filter: hue-rotate(90deg) brightness(1.1) saturate(1.2);
+    transform: scale(1.01);
+  }
+  50% {
+    background-position: 100% 75%;
+    filter: hue-rotate(180deg) brightness(0.9) saturate(0.8);
+    transform: scale(0.99);
+  }
+  75% {
+    background-position: 0% 25%;
+    filter: hue-rotate(270deg) brightness(1.05) saturate(1.1);
+    transform: scale(1.005);
+  }
+}
+
+@keyframes gradientShift {
+  0%, 100% {
+    background: linear-gradient(135deg, 
+      rgba(59, 130, 246, 0.1) 0%, 
+      rgba(147, 51, 234, 0.1) 25%,
+      rgba(59, 130, 246, 0.05) 50%,
+      rgba(147, 51, 234, 0.1) 75%,
+      rgba(59, 130, 246, 0.1) 100%);
+  }
+  33% {
+    background: linear-gradient(135deg, 
+      rgba(147, 51, 234, 0.1) 0%, 
+      rgba(59, 130, 246, 0.1) 25%,
+      rgba(147, 51, 234, 0.05) 50%,
+      rgba(59, 130, 246, 0.1) 75%,
+      rgba(147, 51, 234, 0.1) 100%);
+  }
+  66% {
+    background: linear-gradient(135deg, 
+      rgba(59, 130, 246, 0.15) 0%, 
+      rgba(147, 51, 234, 0.05) 25%,
+      rgba(59, 130, 246, 0.1) 50%,
+      rgba(147, 51, 234, 0.15) 75%,
+      rgba(59, 130, 246, 0.05) 100%);
+  }
+}
+
+/* Ultra Premium Body Styling with Dynamic Background */
+body.reader-page {
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(59, 130, 246, 0.2) 0%, transparent 50%),
+    linear-gradient(135deg, 
+      #667eea 0%, 
+      #764ba2 25%, 
+      #f093fb 50%, 
+      #f5576c 75%, 
+      #4facfe 100%);
+  background-size: 400% 400%;
+  animation: morphBackground 25s ease-in-out infinite;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+body.reader-page::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="1" fill="rgba(255,255,255,0.03)"/></pattern></defs><rect width="100%" height="100%" fill="url(%23grain)"/></svg>');
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.5;
+}
+
+body.reader-page::after {
+  content: '';
+  position: fixed;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: 
+    radial-gradient(circle, transparent 20%, rgba(255, 255, 255, 0.05) 21%, rgba(255, 255, 255, 0.05) 34%, transparent 35%, transparent),
+    linear-gradient(0deg, transparent 24%, rgba(255, 255, 255, 0.05) 25%, rgba(255, 255, 255, 0.05) 26%, transparent 27%, transparent 74%, rgba(255, 255, 255, 0.05) 75%, rgba(255, 255, 255, 0.05) 76%, transparent 77%, transparent);
+  background-size: 50px 50px;
+  animation: float 20s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.3;
+}
+
+/* Page entrance animation */
+.reader-container {
+  animation: fadeIn 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow-x: hidden;
+  z-index: 10;
+}
+
+.reader-container::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(147, 51, 234, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(59, 130, 246, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: -1;
+  animation: morphBackground 10s ease-in-out infinite;
+}
+
+/* Ultra Modern Navigation bar styling */
+.reader-nav {
+  background: 
+    linear-gradient(135deg, 
+      rgba(255, 255, 255, 0.98) 0%, 
+      rgba(248, 250, 252, 0.95) 50%, 
+      rgba(241, 245, 249, 0.92) 100%);
+  backdrop-filter: blur(24px) saturate(180%);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.6);
+  box-shadow: 
+    0 8px 32px rgba(31, 38, 135, 0.1),
+    0 4px 16px rgba(0, 0, 0, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.reader-nav::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(59, 130, 246, 0.8), 
+    rgba(147, 51, 234, 0.8), 
+    transparent);
+  animation: slideShine 3s infinite;
+}
+
+@keyframes slideShine {
+  0% { left: -100%; }
+  50% { left: 100%; }
+  100% { left: 100%; }
+}
+
+.reader-nav.dark {
+  background: 
+    linear-gradient(135deg, 
+      rgba(17, 24, 39, 0.95) 0%, 
+      rgba(17, 24, 39, 0.9) 50%, 
+      rgba(17, 24, 39, 0.95) 100%);
+  border-bottom: 1px solid rgba(75, 85, 99, 0.3);
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    0 1px 0 rgba(255, 255, 255, 0.1) inset;
+}
+
+/* Enhanced Navigation Buttons - Beautiful Modern Design */
+.reader-nav-button {
+  position: relative !important;
+  background: 
+    linear-gradient(135deg, 
+      rgba(255, 255, 255, 0.9) 0%, 
+      rgba(248, 250, 252, 0.8) 50%, 
+      rgba(241, 245, 249, 0.7) 100%) !important;
+  border: 1px solid rgba(226, 232, 240, 0.6) !important;
+  backdrop-filter: blur(20px) saturate(180%) !important;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1) !important;
+  overflow: hidden !important;
+  color: #64748b !important;
+  box-shadow: 
+    0 8px 32px rgba(31, 38, 135, 0.15),
+    0 4px 16px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
+  border-radius: 16px !important;
+  transform-style: preserve-3d !important;
+}
+
+.reader-nav-button svg {
+  color: #64748b !important;
+  z-index: 10 !important;
+  position: relative !important;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1) !important;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1)) !important;
+}
+
+.reader-nav-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(255, 255, 255, 0.4), 
+    transparent);
+  transition: left 0.6s ease;
+  z-index: 1;
+}
+
+.reader-nav-button::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: 
+    radial-gradient(circle, 
+      rgba(59, 130, 246, 0.3) 0%, 
+      transparent 70%);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: all 0.4s ease;
+  z-index: 0;
+}
+
+.reader-nav-button:hover::before {
+  left: 100%;
+}
+
+.reader-nav-button:hover::after {
+  width: 200px;
+  height: 200px;
+}
+
+.reader-nav-button:hover {
+  transform: translateY(-4px) scale(1.03) !important;
+  box-shadow: 
+    0 12px 40px rgba(59, 130, 246, 0.25),
+    0 8px 16px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
+  background: 
+    linear-gradient(135deg, 
+      rgba(255, 255, 255, 0.95) 0%, 
+      rgba(248, 250, 252, 0.9) 50%, 
+      rgba(239, 246, 255, 0.85) 100%) !important;
+  border-color: rgba(59, 130, 246, 0.4) !important;
+}
+
+.reader-nav-button:hover svg {
+  color: #3b82f6 !important;
+  transform: scale(1.1) !important;
+  filter: drop-shadow(0 2px 4px rgba(59, 130, 246, 0.3)) !important;
+}
+
+.reader-nav-button:active {
+  transform: translateY(-1px) scale(1.01) !important;
+  transition: all 0.1s ease !important;
+}
+
+.reader-nav-button.dark {
+  background: 
+    linear-gradient(135deg, 
+      rgba(30, 41, 59, 0.9) 0%, 
+      rgba(51, 65, 85, 0.8) 50%, 
+      rgba(71, 85, 105, 0.7) 100%) !important;
+  border: 1px solid rgba(148, 163, 184, 0.3) !important;
+  color: #cbd5e1 !important;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    0 4px 16px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+}
+
+.reader-nav-button.dark svg {
+  color: #cbd5e1 !important;
+}
+
+.reader-nav-button.dark:hover {
+  background: 
+    linear-gradient(135deg, 
+      rgba(51, 65, 85, 0.95) 0%, 
+      rgba(71, 85, 105, 0.9) 50%, 
+      rgba(100, 116, 139, 0.85) 100%) !important;
+  border-color: rgba(59, 130, 246, 0.4) !important;
+}
+
+.reader-nav-button.dark:hover svg {
+  color: #60a5fa !important;
+}
+
+/* Ultra Beautiful Progress bar styling */
+.reader-progress-container {
+  background: 
+    linear-gradient(90deg, 
+      rgba(255, 255, 255, 0.2) 0%,
+      rgba(255, 255, 255, 0.1) 50%,
+      rgba(255, 255, 255, 0.2) 100%);
+  border-radius: 25px;
+  overflow: hidden;
+  position: relative;
+  padding: 4px;
+  box-shadow: 
+    0 8px 30px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 0 40px rgba(59, 130, 246, 0.12);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.reader-progress-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(255, 255, 255, 0.4), 
+    transparent);
+  animation: shimmer 3s linear infinite;
+  border-radius: 25px;
+}
+
+.reader-progress-bar {
+  background: 
+    linear-gradient(90deg, 
+      #3b82f6 0%, 
+      #8b5cf6 25%, 
+      #06b6d4 50%,
+      #8b5cf6 75%,
+      #3b82f6 100%);
+  background-size: 400% 100%;
+  animation: gradientShift 4s ease-in-out infinite;
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+  height: 12px;
+  box-shadow: 
+    0 0 25px rgba(59, 130, 246, 0.7),
+    0 0 50px rgba(147, 51, 234, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.reader-progress-bar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    linear-gradient(90deg, 
+      transparent 0%,
+      rgba(255, 255, 255, 0.6) 50%,
+      transparent 100%);
+  animation: progressGlow 3s ease-in-out infinite;
+}
+
+.reader-progress-bar::after {
+  content: '';
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  right: 1px;
+  height: 2px;
+  background: 
+    linear-gradient(90deg, 
+      rgba(255, 255, 255, 0.8), 
+      rgba(255, 255, 255, 0.4));
+  border-radius: 12px;
+}
+
+/* Ultra Modern Sidebar styling */
+.reader-sidebar {
+  background: 
+    linear-gradient(135deg, 
+      rgba(255, 255, 255, 0.25) 0%, 
+      rgba(255, 255, 255, 0.15) 50%, 
+      rgba(255, 255, 255, 0.25) 100%);
+  backdrop-filter: blur(40px);
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 
+    4px 0 30px rgba(0, 0, 0, 0.1),
+    1px 0 0 rgba(255, 255, 255, 0.2) inset;
+  animation: slideInFromLeft 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.reader-sidebar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(180deg, 
+    transparent, 
+    rgba(59, 130, 246, 0.6), 
+    rgba(147, 51, 234, 0.6),
+    transparent);
+  animation: float 4s ease-in-out infinite;
+}
+
+.reader-sidebar.dark {
+  background: 
+    linear-gradient(135deg, 
+      rgba(17, 24, 39, 0.9) 0%, 
+      rgba(31, 41, 55, 0.8) 50%, 
+      rgba(17, 24, 39, 0.9) 100%);
+  border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.reader-sidebar-item {
+  position: relative;
+  background: 
+    linear-gradient(145deg, 
+      rgba(255, 255, 255, 0.1) 0%, 
+      rgba(255, 255, 255, 0.05) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  transform-style: preserve-3d;
+}
+
+.reader-sidebar-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, 
+    #3b82f6, 
+    #8b5cf6, 
+    #06b6d4);
+  transform: scaleY(0);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-origin: bottom;
+}
+
+.reader-sidebar-item::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 100% 50%, 
+      rgba(59, 130, 246, 0.1) 0%, 
+      transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.reader-sidebar-item:hover::before {
+  transform: scaleY(1);
+  transform-origin: top;
+}
+
+.reader-sidebar-item:hover::after {
+  opacity: 1;
+}
+
+.reader-sidebar-item:hover {
+  transform: translateX(8px) rotateY(2deg);
+  background: 
+    linear-gradient(145deg, 
+      rgba(59, 130, 246, 0.15) 0%, 
+      rgba(147, 51, 234, 0.1) 100%);
+  border-color: rgba(59, 130, 246, 0.4);
+  box-shadow: 
+    0 8px 25px rgba(0, 0, 0, 0.15),
+    0 0 20px rgba(59, 130, 246, 0.2);
+}
+
+.reader-sidebar-item.active {
+  background: 
+    linear-gradient(145deg, 
+      rgba(59, 130, 246, 0.25) 0%, 
+      rgba(147, 51, 234, 0.2) 100%);
+  border-color: rgba(59, 130, 246, 0.6);
+  box-shadow: 
+    0 8px 30px rgba(59, 130, 246, 0.4),
+    0 0 0 1px rgba(255, 255, 255, 0.3);
+  transform: translateX(4px);
+}
+
+.reader-sidebar-item.active::before {
+  transform: scaleY(1);
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.8);
+}
+
+.reader-sidebar-item.active::after {
+  opacity: 1;
+}
+
+/* Ultra Premium Content area styling */
+.reader-content {
+  background: 
+    linear-gradient(135deg, 
+      rgba(255, 255, 255, 0.25) 0%, 
+      rgba(255, 255, 255, 0.15) 25%,
+      rgba(255, 255, 255, 0.2) 50%, 
+      rgba(255, 255, 255, 0.15) 75%,
+      rgba(255, 255, 255, 0.25) 100%);
+  border-radius: 30px;
+  padding: 3.5rem;
+  margin: 2rem;
+  backdrop-filter: blur(40px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 
+    0 25px 80px rgba(0, 0, 0, 0.12),
+    0 12px 35px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 0 60px rgba(59, 130, 246, 0.05);
+  animation: fadeInUp 1s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
+}
+
+.reader-content:hover {
+  transform: translateY(-2px) rotateX(1deg);
+  box-shadow: 
+    0 30px 100px rgba(0, 0, 0, 0.15),
+    0 15px 45px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    0 0 80px rgba(59, 130, 246, 0.08);
+}
+
+.reader-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 30% 20%, rgba(59, 130, 246, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 70% 80%, rgba(147, 51, 234, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+  animation: morphBackground 15s ease-in-out infinite;
+}
+
+.reader-content::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: 
+    linear-gradient(45deg, 
+      transparent, 
+      rgba(59, 130, 246, 0.1), 
+      transparent, 
+      rgba(147, 51, 234, 0.1), 
+      transparent);
+  background-size: 400% 400%;
+  animation: shimmer 6s linear infinite;
+  border-radius: 27px;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.reader-content.dark {
+  background: 
+    linear-gradient(135deg, 
+      rgba(17, 24, 39, 0.9) 0%, 
+      rgba(31, 41, 55, 0.8) 25%,
+      rgba(17, 24, 39, 0.85) 50%,
+      rgba(31, 41, 55, 0.8) 75%,
+      rgba(17, 24, 39, 0.9) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.reader-content:hover {
+  transform: translateY(-5px) scale(1.005);
+  box-shadow: 
+    0 30px 80px rgba(0, 0, 0, 0.15),
+    0 15px 35px rgba(0, 0, 0, 0.1),
+    0 0 0 1px rgba(255, 255, 255, 0.4);
+}
+
+.reader-content:hover::after {
+  opacity: 1;
+}
+
+/* Typography enhancements */
+.reader-text {
+  line-height: 1.8;
+  text-align: justify;
+  color: #111827 !important; /* Very dark gray cho readability tốt nhất */
+  transition: all 0.3s ease;
+  font-size: 19px !important;
+  font-weight: 500 !important;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1) !important;
+  font-family: 'Inter', 'Segoe UI', sans-serif !important;
+  white-space: pre-wrap !important; /* CRITICAL: Preserve line breaks like Dashboard */
+  word-wrap: break-word !important;
+}
+
+/* Override prose styles AND ensure line breaks are preserved */
+#reader-content * {
+  color: #111827 !important;
+  font-weight: 500 !important;
+  white-space: pre-wrap !important; /* CRITICAL: Preserve line breaks */
+}
+
+/* Force preserve line breaks in HighlightRenderer */
+.select-text {
+  white-space: pre-wrap !important;
+  word-wrap: break-word !important;
+  word-break: break-word !important;
+}
+
+/* Ensure all reader content preserves whitespace like Dashboard */
+.reader-content .select-text,
+.reader-content div[dangerouslySetInnerHTML],
+.reader-content * {
+  white-space: pre-wrap !important;
+}
+
+.reader-text::selection {
+  background: rgba(59, 130, 246, 0.3);
+  color: #111827 !important;
+}
+
+/* Ultra Premium Settings panel styling */
+.reader-settings {
+  background: 
+    linear-gradient(135deg, 
+      rgba(255, 255, 255, 0.18) 0%, 
+      rgba(255, 255, 255, 0.08) 30%,
+      rgba(255, 255, 255, 0.15) 70%, 
+      rgba(255, 255, 255, 0.1) 100%);
+  backdrop-filter: blur(35px);
+  border-left: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 25px 0 0 25px;
+  box-shadow: 
+    -8px 0 40px rgba(0, 0, 0, 0.15),
+    -4px 0 20px rgba(0, 0, 0, 0.08),
+    inset 1px 0 0 rgba(255, 255, 255, 0.4);
+  animation: slideInFromRight 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reader-settings::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 30%, rgba(139, 92, 246, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(236, 72, 153, 0.06) 0%, transparent 50%);
+  pointer-events: none;
+  animation: morphBackground 20s ease-in-out infinite;
+}
+
+.reader-settings.dark {
+  background: 
+    linear-gradient(135deg, 
+      rgba(17, 24, 39, 0.95) 0%, 
+      rgba(31, 41, 55, 0.85) 30%,
+      rgba(55, 65, 81, 0.9) 70%,
+      rgba(17, 24, 39, 0.95) 100%);
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.reader-settings:hover {
+  transform: translateX(-5px) scale(1.005);
+  box-shadow: 
+    -12px 0 60px rgba(0, 0, 0, 0.2),
+    -6px 0 30px rgba(0, 0, 0, 0.12),
+    inset 1px 0 0 rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(45px);
+}
+
+.reader-settings-control {
+  background: 
+    linear-gradient(135deg, 
+      rgba(255, 255, 255, 0.15) 0%, 
+      rgba(255, 255, 255, 0.08) 50%,
+      rgba(255, 255, 255, 0.12) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  padding: 1.5rem;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(20px);
+  box-shadow: 
+    0 8px 25px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.reader-settings-control::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    linear-gradient(45deg, 
+      transparent, 
+      rgba(255, 255, 255, 0.1), 
+      transparent);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+}
+
+.reader-settings-control:hover {
+  background: 
+    linear-gradient(135deg, 
+      rgba(255, 255, 255, 0.25) 0%, 
+      rgba(255, 255, 255, 0.15) 50%,
+      rgba(255, 255, 255, 0.2) 100%);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 
+    0 15px 35px rgba(0, 0, 0, 0.15),
+    0 5px 15px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.reader-settings-control:hover::before {
+  opacity: 1;
+}
+
+/* Range input styling */
+.reader-range {
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #e2e8f0, #cbd5e1);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.reader-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(59, 130, 246, 0.4);
+  transition: all 0.3s ease;
+}
+
+.reader-range::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 4px 20px rgba(59, 130, 246, 0.6);
+}
+
+.reader-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 10px rgba(59, 130, 246, 0.4);
+}
+
+/* Enhanced Bottom navigation */
+.reader-bottom-nav {
+  background: 
+    linear-gradient(135deg, 
+      rgba(255, 255, 255, 0.98) 0%, 
+      rgba(255, 255, 255, 0.95) 50%, 
+      rgba(255, 255, 255, 0.98) 100%);
+  backdrop-filter: blur(30px);
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 
+    0 -12px 40px rgba(0, 0, 0, 0.12),
+    0 -2px 8px rgba(0, 0, 0, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  position: relative;
+  overflow: hidden;
+}
+
+.reader-bottom-nav::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(59, 130, 246, 0.6), 
+    rgba(147, 51, 234, 0.6), 
+    transparent);
+  animation: slideShine 4s infinite;
+}
+
+.reader-bottom-nav.dark {
+  background: 
+    linear-gradient(135deg, 
+      rgba(17, 24, 39, 0.98) 0%, 
+      rgba(17, 24, 39, 0.95) 50%, 
+      rgba(17, 24, 39, 0.98) 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 
+    0 -12px 40px rgba(0, 0, 0, 0.4),
+    0 -2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Enhanced Chapter Navigation Buttons */
+.reader-nav-chapter-button {
+  background: 
+    linear-gradient(145deg, 
+      rgba(255, 255, 255, 0.2) 0%, 
+      rgba(255, 255, 255, 0.1) 50%, 
+      rgba(255, 255, 255, 0.15) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(15px);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 
+    0 4px 15px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.reader-nav-chapter-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(255, 255, 255, 0.3), 
+    transparent);
+  transition: left 0.6s ease;
+}
+
+.reader-nav-chapter-button:not(:disabled):hover {
+  transform: translateY(-3px) scale(1.02);
+  background: 
+    linear-gradient(145deg, 
+      rgba(59, 130, 246, 0.25) 0%, 
+      rgba(147, 51, 234, 0.2) 50%, 
+      rgba(59, 130, 246, 0.25) 100%);
+  border-color: rgba(59, 130, 246, 0.5);
+  box-shadow: 
+    0 12px 35px rgba(59, 130, 246, 0.4),
+    0 0 20px rgba(147, 51, 234, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.reader-nav-chapter-button:not(:disabled):hover::before {
+  left: 100%;
+}
+
+.reader-nav-chapter-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  filter: grayscale(50%);
+}
+
+/* Modal styling */
+.reader-modal {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.reader-modal.dark {
+  background: rgba(17, 24, 39, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.reader-modal-button {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reader-modal-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Search bar styling */
+.reader-search {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.reader-search:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(59, 130, 246, 0.5);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Loading animations */
+.reader-loading {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.reader-loading-spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Chapter transition effects */
+.reader-chapter-enter {
+  animation: slideInFromRight 0.4s ease-out;
+}
+
+.reader-chapter-exit {
+  animation: slideInFromLeft 0.4s ease-out reverse;
+}
+
+/* Touch feedback - DISABLED to prevent conflict with highlighting */
+.reader-touch-area {
+  position: relative;
+}
+
+/* Disabled touch effect to prevent conflict with text selection
+.reader-touch-area::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(59, 130, 246, 0.3);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+.reader-touch-area:active::after {
+  width: 100px;
+  height: 100px;
+}
+*/
+
+/* Bookmark animation */
+.reader-bookmark {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reader-bookmark:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.reader-bookmark.active {
+  animation: float 2s ease-in-out infinite;
+  color: #fbbf24;
+  filter: drop-shadow(0 0 8px rgba(251, 191, 36, 0.6));
+}
+
+/* Responsive enhancements */
+@media (max-width: 768px) {
+  .reader-content {
+    margin: 0.5rem;
+    padding: 1rem;
+    border-radius: 15px;
+  }
+  
+  .reader-nav-button {
+    padding: 0.5rem;
+  }
+  
+  .reader-sidebar {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+/* Scrollbar styling */
+.reader-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.reader-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.reader-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #3b82f6, #8b5cf6);
+  border-radius: 4px;
+}
+
+.reader-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #2563eb, #7c3aed);
+}
+
+/* Dark theme specific enhancements */
+.dark .reader-text {
+  color: #f9fafb !important; /* Light text cho dark mode */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.dark #reader-content * {
+  color: #f9fafb !important;
+}
+
+/* Force text styling */
+.reader-content-text {
+  color: #111827 !important;
+  font-weight: 500 !important;
+  font-size: 19px !important;
+  line-height: 1.9 !important;
+}
+
+.dark .reader-nav-button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Accessibility enhancements */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus styles for accessibility */
+.reader-focusable:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .reader-nav,
+  .reader-sidebar,
+  .reader-settings,
+  .reader-content {
+    background: var(--bg-color, white);
+    border: 2px solid var(--border-color, black);
+  }
+}
+
+/* Print styles */
+@media print {
+  .reader-nav,
+  .reader-sidebar,
+  .reader-settings,
+  .reader-bottom-nav {
+    display: none !important;
+  }
+  
+  .reader-content {
+    background: white !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
